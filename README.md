@@ -2,25 +2,23 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Eng+Apdow+%F0%9F%91%8B;Software+Developer;Full-Stack+%26+Product+Builder;Turning+ideas+into+useful+software" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Eng+Apdow+%F0%9F%91%8B;Software+Developer;Full-Stack+%26+Product+Builder;Turning+ideas+into+useful+software" alt="Typing introduction" />
 
-  <p>
-    <strong>Student · Software Developer · Product Builder</strong>
-  </p>
+  <p><strong>Student · Software Developer · Product Builder</strong></p>
 
   <p>
     <a href="https://github.com/ApdowJr">
-      <img src="https://img.shields.io/github/followers/ApdowJr?style=for-the-badge&logo=github&label=Followers&color=7c3aed" alt="GitHub followers" />
+      <img src="https://img.shields.io/github/followers/ApdowJr?style=for-the-badge&logo=github&label=Followers&color=0891B2" alt="GitHub followers" />
     </a>
     <a href="https://github.com/ApdowJr?tab=repositories">
-      <img src="https://img.shields.io/badge/Explore-Projects-8b5cf6?style=for-the-badge&logo=github" alt="Explore projects" />
+      <img src="https://img.shields.io/badge/Explore-Projects-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
     </a>
     <a href="https://midesync.com">
-      <img src="https://img.shields.io/badge/Visit-MideSync-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MideSync website" />
+      <img src="https://img.shields.io/badge/Visit-MideSync-155E75?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MideSync website" />
     </a>
   </p>
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=7c3aed&height=2&section=header" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=22D3EE&height=2&section=header" width="100%" alt="" />
 
 </div>
 
@@ -36,21 +34,21 @@ My interests span full-stack development, product engineering, thoughtful UI/UX,
 - 🔐 Care about security, reliability, and maintainable systems.
 - 🌱 Always learning, experimenting, and shipping.
 
-## 🛠️ Tech Stack
+## ⚙️ Tech Stack
 
 <p align="left">
   <strong>Languages</strong><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,dart" alt="TypeScript, JavaScript, Python and Dart" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,dart&theme=dark" alt="TypeScript, JavaScript, Python and Dart" />
 </p>
 
 <p align="left">
   <strong>Frontend & Mobile</strong><br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter" alt="Next.js, React, Tailwind CSS and Flutter" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter&theme=dark" alt="Next.js, React, Tailwind CSS and Flutter" />
 </p>
 
 <p align="left">
   <strong>Backend, Database & Tools</strong><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,postgres,git,github,vscode" alt="Node.js, Supabase, Firebase, PostgreSQL, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,postgres,git,github,vscode&theme=dark" alt="Node.js, Supabase, Firebase, PostgreSQL, Git, GitHub and VS Code" />
 </p>
 
 ## 🚀 Featured Projects
@@ -60,25 +58,36 @@ My interests span full-stack development, product engineering, thoughtful UI/UX,
     <td width="50%" valign="top">
       <h3>💬 MideSync</h3>
       <p>A customer support platform that brings conversations, customers, and teams together in one workspace.</p>
-      <a href="https://midesync.com"><strong>Explore MideSync →</strong></a>
+      <a href="https://midesync.com">
+        <img src="https://img.shields.io/badge/OPEN_WEBSITE-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open MideSync website" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>📱 Flowtop</h3>
       <p>A Flutter application focused on personal productivity and team collaboration.</p>
-      <a href="https://github.com/ApdowJr/Flowtop"><strong>View on GitHub →</strong></a>
+      <a href="https://github.com/ApdowJr/Flowtop">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View Flowtop repository" />
+      </a>
     </td>
   </tr>
 </table>
 
-## 📊 GitHub Overview
+## 📈 GitHub Overview
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ApdowJr&show_icons=true&hide_border=true&theme=transparent&title_color=8b5cf6&icon_color=8b5cf6&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ApdowJr&layout=compact&hide_border=true&theme=transparent&title_color=8b5cf6" alt="Most used languages" />
+  <a href="https://github.com/ApdowJr?tab=repositories">
+    <img src="https://img.shields.io/badge/Public_Repositories-Explore-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories" />
+  </a>
+  <a href="https://github.com/ApdowJr?tab=followers">
+    <img src="https://img.shields.io/github/followers/ApdowJr?style=for-the-badge&logo=github&label=Community&color=0E7490" alt="GitHub community" />
+  </a>
+  <a href="https://github.com/ApdowJr/Flowtop">
+    <img src="https://img.shields.io/github/stars/ApdowJr/Flowtop?style=for-the-badge&logo=github&label=Flowtop%20stars&color=155E75" alt="Flowtop stars" />
+  </a>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ApdowJr&hide_border=true&theme=transparent&ring=8b5cf6&fire=8b5cf6&currStreakLabel=8b5cf6" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=ApdowJr&hide_border=true&theme=transparent&ring=22D3EE&fire=0891B2&currStreakLabel=0891B2&sideLabels=94A3B8&dates=64748B" alt="GitHub contribution streak" />
 </div>
 
 ## 🌱 What I'm Exploring
@@ -93,10 +102,10 @@ My interests span full-stack development, product engineering, thoughtful UI/UX,
 
 <p align="left">
   <a href="https://github.com/ApdowJr">
-    <img src="https://img.shields.io/badge/GitHub-ApdowJr-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-ApdowJr-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
   <a href="https://midesync.com">
-    <img src="https://img.shields.io/badge/Website-MideSync-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MideSync website" />
+    <img src="https://img.shields.io/badge/Website-MideSync-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MideSync website" />
   </a>
 </p>
 
@@ -105,6 +114,6 @@ My interests span full-stack development, product engineering, thoughtful UI/UX,
 <div align="center">
   <em>"Great software is built with curiosity, consistency, and purpose."</em>
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=7c3aed&height=2&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=22D3EE&height=2&section=footer" width="100%" alt="" />
   <sub>Thanks for stopping by ✨</sub>
 </div>
